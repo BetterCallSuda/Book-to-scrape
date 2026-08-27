@@ -1,0 +1,24 @@
+🎯 Project workflow
+Website
+   ↓
+Requests
+   ↓
+HTML page
+   ↓
+BeautifulSoup
+   ↓
+Find book information
+   ↓
+Extract data
+   ↓
+Python list
+   ↓
+CSV file
+
+
+
+Project structure
+web_scraping/
+│
+├── main.py
+└── books.csv
